@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<multimedia>
+  <item id="img01" tipo="imagen">
+    <titulo>Logo de Nica Gaming</titulo>
+    <ruta>images/logo.png</ruta>
+    <descripcion>Archivo PNG con fondo transparente.</descripcion>
+  </item>
+
+  <item id="aud01" tipo="audio">
+    <titulo>Audio del promocional</titulo>
+    <ruta>audio/audio.mp3</ruta>
+    <descripcion>Archivo de audio en formato MP3.</descripcion>
+  </item>
+
+  <item id="vid01" tipo="video">
+    <titulo>Video promocional</titulo>
+    <ruta>video/video.mp4</ruta>
+    <descripcion>Archivo de video en formato MP4.</descripcion>
+  </item>
+</multimedia>
